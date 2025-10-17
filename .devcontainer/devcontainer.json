@@ -1,7 +1,4 @@
 {
-	"name": "Go",
-	"image": "mcr.microsoft.com/devcontainers/go:1-1.24-bookworm",
-	"features": {
-		"ghcr.io/prplecake/devcontainer-features/dart-sass:1": {}
-	}
+	"name": "Hugo",
+	"dockerFile": "Dockerfile"
 }
