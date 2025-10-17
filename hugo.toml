@@ -1,0 +1,4 @@
+baseURL = 'https://devz-tools.github.io/'
+languageCode = 'en-au'
+title = 'DevZ Tools'
+theme = 'ananke'
